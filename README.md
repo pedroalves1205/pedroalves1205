@@ -1,9 +1,9 @@
 ## Olá! Eu sou o Pedro Augusto 👋
 
-Sou um Desenvolvedor Full Stack apaixonado pelo ecossistema PHP. Tenho foco em transformar regras de negócio complexas em sistemas web organizados e funcionais. Atualmente, busco evoluir minhas práticas de Engenharia de Software e Arquitetura de Sistemas.
+Sou um Analista de Sistemas e Desenvolvedor Full Stack. Tenho foco em transformar regras de negócio complexas em sistemas web organizados e funcionais que resolvam problemas reais. Atualmente, busco evoluir minhas práticas de Engenharia de Software e Arquitetura de Sistemas.
 
 ### 👨‍💻 Sobre Mim
-* 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** na FATEC Itapetininga.
+* 🎓 Formado em **Análise e Desenvolvimento de Sistemas** pela FATEC Itapetininga e **Técnico em Informática** pelo IFSP Itapetininga.
 * 💻 Foco principal em Back-end com **PHP** e **Laravel**, desenvolvendo APIs estruturadas.
 * 🎨 Experiência em Front-end utilizando **HTML, CSS, Bootstrap, JavaScript e Livewire** para criar interfaces reativas e limpas.
 * 🚀 Sempre aprendendo sobre boas práticas (SOLID, Clean Code) e segurança em aplicações web.
